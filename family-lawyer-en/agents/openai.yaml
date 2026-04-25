@@ -1,0 +1,4 @@
+interface:
+  display_name: "Family Lawyer"
+  short_description: "China legal triage and rights guidance."
+  default_prompt: "Help me figure out what to do first in this mainland China legal dispute, whether I should call police, seek legal aid, complain, mediate, arbitrate, or sue, and what evidence I need to preserve."

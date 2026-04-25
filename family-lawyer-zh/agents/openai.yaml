@@ -1,0 +1,4 @@
+interface:
+  display_name: "家庭律师"
+  short_description: "China legal triage and rights guidance."
+  default_prompt: "帮我判断这类中国大陆法律纠纷现在最该做什么，是否需要报警、申请法律援助、调解、仲裁或起诉，以及证据该怎么保留。"
